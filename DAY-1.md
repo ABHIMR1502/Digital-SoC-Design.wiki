@@ -28,4 +28,21 @@
 #  OpenLANE ASIC Flow
 ![image](https://github.com/ABHIMR1502/Digital-SoC-Design/assets/79500348/19f4b185-4152-44ab-b992-02a731bbe687)
 
-/home/vsduser/Pictures/Screenshot from 2024-03-28 15-57-59.png
+![Screenshot from 2024-03-28 15-50-10](https://github.com/ABHIMR1502/Digital-SoC-Design/assets/79500348/27b7f093-f17b-4fc9-953c-6a5e3be6de1c)
+
+![Screenshot from 2024-03-28 15-57-59](https://github.com/ABHIMR1502/Digital-SoC-Design/assets/79500348/5ea82939-c422-423f-827d-21d5b841a191)
+
+![Screenshot from 2024-03-28 16-11-46](https://github.com/ABHIMR1502/Digital-SoC-Design/assets/79500348/e8dc3af2-2f64-4fc6-ba19-3afef91ea990)
+
+![Screenshot from 2024-03-28 16-18-03](https://github.com/ABHIMR1502/Digital-SoC-Design/assets/79500348/fb75d227-63ce-4471-95d1-f60172b1e8c3)
+
+![Screenshot from 2024-03-28 16-21-37](https://github.com/ABHIMR1502/Digital-SoC-Design/assets/79500348/e25bbf9f-5830-4d98-a669-fb2883a28669)
+
+![Screenshot from 2024-03-28 16-30-09](https://github.com/ABHIMR1502/Digital-SoC-Design/assets/79500348/d1fff469-3e8b-4fb8-ac69-6a3a81ff3fb9)
+
+![Screenshot from 2024-03-28 19-04-05](https://github.com/ABHIMR1502/Digital-SoC-Design/assets/79500348/90e02a19-ad17-4063-943d-3081743cf160)
+
+![Screenshot from 2024-03-28 19-23-30](https://github.com/ABHIMR1502/Digital-SoC-Design/assets/79500348/3404756b-c8f9-4204-97ce-77a6c5dc0861)
+
+![Screenshot from 2024-03-28 19-24-09](https://github.com/ABHIMR1502/Digital-SoC-Design/assets/79500348/86430ad5-092f-499d-b5f8-53d6aad2c045)
+
