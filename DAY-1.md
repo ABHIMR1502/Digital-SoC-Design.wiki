@@ -7,3 +7,18 @@ Open Source Digital ASIC Design
 
 RTL2GDS Flow
 ![image](https://github.com/ABHIMR1502/Digital-SoC-Design/assets/79500348/4e966e81-3d32-41c2-8eb4-90b090d7682b)
+1. Synthesis: HDL code is converted into an optimized gate-level netlist based on the standard cell library provided.
+2. FLoor and power planning:
+   * Chip floor planning: This includes partitioning of the chip die into different building blocks and also placing of the I/O pads.
+   * Macro floor planning: This includes defining of the dimensions, pin locations, row etc.
+   * Power Planning: ->Power planning defines the power required by the all the macros, standard cells and other cells 
+                     ->Power Distribution Levels: Power Rings, Power Straps, and Power Rails are the three levels that 
+                       distribute power across the chip. They each carry VDD and VSS.
+3. Placement: Using a post-synthesis netlist and floor-planning/physical design limitations, arranging the standard cells on the chip to create a 
+              physical layout.
+4. Clock Tree Synthesis: Involves providing clock signals to all the sequential elements in the design to obtain minimum skew usually in the form of a 
+                         tree(H, X, pi tree, Fish Bone).
+5. Routing:  Includes making wires to connect the various cells to create a physical layout.
+6. SignOff: This includes timing (STA) and physical(DRC, LVS) verifications
+
+
