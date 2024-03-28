@@ -1,11 +1,11 @@
-Digital ASIC Design
+# Digital ASIC Design
 
 ![image](https://github.com/ABHIMR1502/Digital-SoC-Design/assets/79500348/bf20d9f7-0c33-447f-93c4-48d780fd91a4)
 
-Open Source Digital ASIC Design
+# Open Source Digital ASIC Design
 ![image](https://github.com/ABHIMR1502/Digital-SoC-Design/assets/79500348/334cdb8a-7d5d-4695-b962-22ffa7c1aa71)
 
-RTL2GDS Flow
+# RTL2GDS Flow
 ![image](https://github.com/ABHIMR1502/Digital-SoC-Design/assets/79500348/4e966e81-3d32-41c2-8eb4-90b090d7682b)
 1. Synthesis: HDL code is converted into an optimized gate-level netlist based on the standard cell library provided.
 2. FLoor and power planning:
