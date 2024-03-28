@@ -25,3 +25,5 @@
 ![image](https://github.com/ABHIMR1502/Digital-SoC-Design/assets/79500348/d2e51da5-aac9-40ed-85a0-ba3663614956)
 ![image](https://github.com/ABHIMR1502/Digital-SoC-Design/assets/79500348/99207e59-6973-4cbd-b8b3-be26df3393f5)
 
+#  OpenLANE ASIC Flow
+![image](https://github.com/ABHIMR1502/Digital-SoC-Design/assets/79500348/19f4b185-4152-44ab-b992-02a731bbe687)
