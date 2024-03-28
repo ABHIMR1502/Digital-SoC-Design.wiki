@@ -21,4 +21,7 @@
 5. Routing:  Includes making wires to connect the various cells to create a physical layout.
 6. SignOff: This includes timing (STA) and physical(DRC, LVS) verifications
 
+# OpenLANE and strive chipset
+![image](https://github.com/ABHIMR1502/Digital-SoC-Design/assets/79500348/d2e51da5-aac9-40ed-85a0-ba3663614956)
+![image](https://github.com/ABHIMR1502/Digital-SoC-Design/assets/79500348/99207e59-6973-4cbd-b8b3-be26df3393f5)
 
