@@ -40,11 +40,11 @@
    * package required openlane 0.9
 ![Screenshot from 2024-03-28 16-11-46](https://github.com/ABHIMR1502/Digital-SoC-Design/assets/79500348/e8dc3af2-2f64-4fc6-ba19-3afef91ea990)
 
-# Design setup stage for picorv32a
-->prep -design picorv32a
+# Design setup stage and synthesis for picorv32a
+->commands used
+    * prep -design picorv32a
+    * run_synthesis
 ![Screenshot from 2024-03-28 16-21-37](https://github.com/ABHIMR1502/Digital-SoC-Design/assets/79500348/e25bbf9f-5830-4d98-a669-fb2883a28669)
-
-![Screenshot from 2024-03-28 16-30-09](https://github.com/ABHIMR1502/Digital-SoC-Design/assets/79500348/d1fff469-3e8b-4fb8-ac69-6a3a81ff3fb9)
 
 ![Screenshot from 2024-03-28 19-04-05](https://github.com/ABHIMR1502/Digital-SoC-Design/assets/79500348/90e02a19-ad17-4063-943d-3081743cf160)
 
