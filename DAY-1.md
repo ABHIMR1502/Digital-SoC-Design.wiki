@@ -41,9 +41,12 @@
 ![Screenshot from 2024-03-28 16-11-46](https://github.com/ABHIMR1502/Digital-SoC-Design/assets/79500348/e8dc3af2-2f64-4fc6-ba19-3afef91ea990)
 
 # Design setup stage and synthesis for picorv32a
+
 ->commands used
-    * prep -design picorv32a
-    * run_synthesis
+
+   * prep -design picorv32a
+   * run_synthesis
+
 ![Screenshot from 2024-03-28 16-21-37](https://github.com/ABHIMR1502/Digital-SoC-Design/assets/79500348/e25bbf9f-5830-4d98-a669-fb2883a28669)
 
 ![Screenshot from 2024-03-28 19-04-05](https://github.com/ABHIMR1502/Digital-SoC-Design/assets/79500348/90e02a19-ad17-4063-943d-3081743cf160)
