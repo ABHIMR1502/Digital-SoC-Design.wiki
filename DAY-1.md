@@ -34,10 +34,12 @@
 ![Screenshot from 2024-03-28 15-57-59](https://github.com/ABHIMR1502/Digital-SoC-Design/assets/79500348/5ea82939-c422-423f-827d-21d5b841a191)
 
 # Running docker command
-![Screenshot from 2024-03-28 16-11-46](https://github.com/ABHIMR1502/Digital-SoC-Design/assets/79500348/e8dc3af2-2f64-4fc6-ba19-3afef91ea990)
+
 ->commands used
    * ./flow.tcl -interactive
    * package required openlane 0.9
+![Screenshot from 2024-03-28 16-11-46](https://github.com/ABHIMR1502/Digital-SoC-Design/assets/79500348/e8dc3af2-2f64-4fc6-ba19-3afef91ea990)
+
 ![Screenshot from 2024-03-28 16-18-03](https://github.com/ABHIMR1502/Digital-SoC-Design/assets/79500348/fb75d227-63ce-4471-95d1-f60172b1e8c3)
 
 ![Screenshot from 2024-03-28 16-21-37](https://github.com/ABHIMR1502/Digital-SoC-Design/assets/79500348/e25bbf9f-5830-4d98-a669-fb2883a28669)
