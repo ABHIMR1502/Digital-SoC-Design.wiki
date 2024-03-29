@@ -28,10 +28,12 @@
 #  OpenLANE ASIC Flow
 ![image](https://github.com/ABHIMR1502/Digital-SoC-Design/assets/79500348/19f4b185-4152-44ab-b992-02a731bbe687)
 
+# Exploring OpenLANE Directory 
 ![Screenshot from 2024-03-28 15-50-10](https://github.com/ABHIMR1502/Digital-SoC-Design/assets/79500348/27b7f093-f17b-4fc9-953c-6a5e3be6de1c)
 
 ![Screenshot from 2024-03-28 15-57-59](https://github.com/ABHIMR1502/Digital-SoC-Design/assets/79500348/5ea82939-c422-423f-827d-21d5b841a191)
 
+# Running docker command
 ![Screenshot from 2024-03-28 16-11-46](https://github.com/ABHIMR1502/Digital-SoC-Design/assets/79500348/e8dc3af2-2f64-4fc6-ba19-3afef91ea990)
 
 ![Screenshot from 2024-03-28 16-18-03](https://github.com/ABHIMR1502/Digital-SoC-Design/assets/79500348/fb75d227-63ce-4471-95d1-f60172b1e8c3)
