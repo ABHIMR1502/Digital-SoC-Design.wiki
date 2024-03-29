@@ -50,8 +50,12 @@
 ![Screenshot from 2024-03-28 16-21-37](https://github.com/ABHIMR1502/Digital-SoC-Design/assets/79500348/e25bbf9f-5830-4d98-a669-fb2883a28669)
 
 ![Screenshot from 2024-03-28 19-04-05](https://github.com/ABHIMR1502/Digital-SoC-Design/assets/79500348/90e02a19-ad17-4063-943d-3081743cf160)
+# Report generated after synthesis
 
 ![Screenshot from 2024-03-28 19-23-30](https://github.com/ABHIMR1502/Digital-SoC-Design/assets/79500348/3404756b-c8f9-4204-97ce-77a6c5dc0861)
+
+->To calculate Flop Ratio
+     $Flop Ratio = No. of D-FlipfLops/Total No. of cells$
 
 ![Screenshot from 2024-03-28 19-24-09](https://github.com/ABHIMR1502/Digital-SoC-Design/assets/79500348/86430ad5-092f-499d-b5f8-53d6aad2c045)
 
