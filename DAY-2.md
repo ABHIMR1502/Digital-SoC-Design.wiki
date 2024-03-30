@@ -36,3 +36,10 @@
 ![Screenshot from 2024-03-29 22-33-39](https://github.com/ABHIMR1502/Digital-SoC-Design/assets/79500348/9583569c-3f88-4007-866e-7ae773235fc6)
 
 ![Screenshot from 2024-03-29 22-40-14](https://github.com/ABHIMR1502/Digital-SoC-Design/assets/79500348/a4e5f256-439f-492c-933e-8d0912e37438)
+
+![image](https://github.com/ABHIMR1502/Digital-SoC-Design/assets/79500348/66d4b3f3-6379-4eac-9b45-9c1f5a05232a)
+
+![image](https://github.com/ABHIMR1502/Digital-SoC-Design/assets/79500348/b675702e-638e-4f74-b9c4-e350ba9784e2)
+
+![image](https://github.com/ABHIMR1502/Digital-SoC-Design/assets/79500348/9e1f29c5-6c8c-4232-9048-fb6f3bf8e039)
+
