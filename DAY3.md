@@ -1,1 +1,1 @@
-![image](https://github.com/ABHIMR1502/Digital-SoC-Design/assets/79500348/92dec6af-5416-47e0-8749-6deb8583c16c)
+![image](https://github.com/ABHIMR1502/Digital-SoC-Design/assets/79500348/01e9a848-8399-4454-b8f0-f355d0b41f43)
